@@ -1,0 +1,122 @@
+[
+  {
+    "id": "OL27448W",
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "category": "fantasy",
+    "price": 64,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%232e4053'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>The Lord of the Rings</text></svg>",
+    "year": 1954,
+    "pages": 1178
+  },
+  {
+    "id": "OL82563W",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "category": "fantasy",
+    "price": 16,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%2378281f'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Harry Potter</text></svg>",
+    "year": 1997,
+    "pages": 223
+  },
+  {
+    "id": "OL27482W",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "category": "fantasy",
+    "price": 21,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%231e8449'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>The Hobbit</text></svg>",
+    "year": 1937,
+    "pages": 310
+  },
+  {
+    "id": "OL893414W",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "category": "science_fiction",
+    "price": 31,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23b9770e'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Dune</text></svg>",
+    "year": 1965,
+    "pages": 528
+  },
+  {
+    "id": "OL46125W",
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "category": "science_fiction",
+    "price": 19,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%231b4f72'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Foundation</text></svg>",
+    "year": 1951,
+    "pages": 272
+  },
+  {
+    "id": "OL1168083W",
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "science_fiction",
+    "price": 18,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23922b21'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>1984</text></svg>",
+    "year": 1949,
+    "pages": 262
+  },
+  {
+    "id": "OL1847755W",
+    "title": "History of the Filipino People",
+    "author": "Teodoro A. Agoncillo",
+    "category": "history",
+    "price": 37,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23512e5f'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Filipino People</text></svg>",
+    "year": 1969,
+    "pages": 637
+  },
+  {
+    "id": "OL50283W",
+    "title": "A People's History of the United States",
+    "author": "Howard Zinn",
+    "category": "history",
+    "price": 31,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23283747'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>People's History</text></svg>",
+    "year": 1980,
+    "pages": 529
+  },
+  {
+    "id": "OL15100470W",
+    "title": "At Home: A Short History of Private Life",
+    "author": "Bill Bryson",
+    "category": "history",
+    "price": 32,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%237e5109'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>At Home</text></svg>",
+    "year": 2010,
+    "pages": 536
+  },
+  {
+    "id": "OL45804W",
+    "title": "Fantastic Mr Fox",
+    "author": "Roald Dahl",
+    "category": "children",
+    "price": 13,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23d35400'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Fantastic Mr Fox</text></svg>",
+    "year": 1970,
+    "pages": 153
+  },
+  {
+    "id": "OL99509W",
+    "title": "The Railway Children",
+    "author": "Edith Nesbit",
+    "category": "children",
+    "price": 20,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23117864'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Railway Children</text></svg>",
+    "year": 1906,
+    "pages": 309
+  },
+  {
+    "id": "OL99499W",
+    "title": "Five Children and It",
+    "author": "Edith Nesbit",
+    "category": "children",
+    "price": 10,
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%236c3483'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Five Children and It</text></svg>",
+    "year": 1905,
+    "pages": 97
+  }
+]
