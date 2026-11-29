@@ -5,7 +5,7 @@
     "author": "J.R.R. Tolkien",
     "category": "fantasy",
     "price": 64,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%232e4053'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>The Lord of the Rings</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%232e4053'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>The Lord of the Rings</text></svg>",
     "year": 1954,
     "pages": 1178
   },
@@ -15,7 +15,7 @@
     "author": "J.K. Rowling",
     "category": "fantasy",
     "price": 16,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%2378281f'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Harry Potter</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%2378281f'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Harry Potter</text></svg>",
     "year": 1997,
     "pages": 223
   },
@@ -25,7 +25,7 @@
     "author": "J.R.R. Tolkien",
     "category": "fantasy",
     "price": 21,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%231e8449'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>The Hobbit</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%231e8449'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>The Hobbit</text></svg>",
     "year": 1937,
     "pages": 310
   },
@@ -35,7 +35,7 @@
     "author": "Frank Herbert",
     "category": "science_fiction",
     "price": 31,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23b9770e'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Dune</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%23b9770e'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Dune</text></svg>",
     "year": 1965,
     "pages": 528
   },
@@ -45,7 +45,7 @@
     "author": "Isaac Asimov",
     "category": "science_fiction",
     "price": 19,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%231b4f72'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Foundation</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%231b4f72'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Foundation</text></svg>",
     "year": 1951,
     "pages": 272
   },
@@ -55,17 +55,17 @@
     "author": "George Orwell",
     "category": "science_fiction",
     "price": 18,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23922b21'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>1984</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%23922b21'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>1984</text></svg>",
     "year": 1949,
     "pages": 262
   },
   {
-    "id": "OL1847755W",
+    "id": "OL1629183W",
     "title": "History of the Filipino People",
     "author": "Teodoro A. Agoncillo",
     "category": "history",
     "price": 37,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23512e5f'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Filipino People</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%23512e5f'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Filipino People</text></svg>",
     "year": 1969,
     "pages": 637
   },
@@ -75,7 +75,7 @@
     "author": "Howard Zinn",
     "category": "history",
     "price": 31,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23283747'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>People's History</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%23283747'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>People's History</text></svg>",
     "year": 1980,
     "pages": 529
   },
@@ -85,7 +85,7 @@
     "author": "Bill Bryson",
     "category": "history",
     "price": 32,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%237e5109'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>At Home</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%237e5109'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>At Home</text></svg>",
     "year": 2010,
     "pages": 536
   },
@@ -95,7 +95,7 @@
     "author": "Roald Dahl",
     "category": "children",
     "price": 13,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23d35400'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Fantastic Mr Fox</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%23d35400'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Fantastic Mr Fox</text></svg>",
     "year": 1970,
     "pages": 153
   },
@@ -105,7 +105,7 @@
     "author": "Edith Nesbit",
     "category": "children",
     "price": 20,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%23117864'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Railway Children</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%23117864'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Railway Children</text></svg>",
     "year": 1906,
     "pages": 309
   },
@@ -115,7 +115,7 @@
     "author": "Edith Nesbit",
     "category": "children",
     "price": 10,
-    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='300'><rect width='100%' height='100%' fill='%236c3483'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Five Children and It</text></svg>",
+    "cover": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org/2000/svg' width='200' height='300'><rect width='100%' height='100%' fill='%236c3483'/><text x='50%' y='50%' fill='white' font-family='sans-serif' font-size='14' text-anchor='middle'>Five Children and It</text></svg>",
     "year": 1905,
     "pages": 97
   }
