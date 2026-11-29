@@ -12,9 +12,19 @@ export function createBookCard(
   const card = document.createElement('article')
   card.className = 'book-card'
   card.dataset.bookId = book.id
-  card.style.cursor = 'pointer'
-  card.addEventListener('click', () => {
+  card.tabIndex = 0
+  card.setAttribute('role', 'link')
+  card.setAttribute('aria-label', `${book.title}, ${book.author}`)
+
+  const openBookPage = (): void => {
     window.location.hash = `#/book/${encodeURIComponent(book.id)}`
+  }
+
+  card.addEventListener('click', openBookPage)
+  card.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' && event.target === card) {
+      openBookPage()
+    }
   })
 
   const imageWrapper = document.createElement('div')
