@@ -18,7 +18,9 @@ export function increase(cart: CartItem[], bookId: string): CartItem[] {
 
 export function decrease(cart: CartItem[], bookId: string): CartItem[] {
   return cart.map((item) =>
-    item.book.id === bookId ? { ...item, quantity: Math.max(1, item.quantity - 1) } : item,
+    item.book.id === bookId
+      ? { ...item, quantity: Math.max(1, item.quantity - 1) }
+      : item,
   )
 }
 
