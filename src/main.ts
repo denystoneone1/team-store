@@ -6,6 +6,7 @@ import { createHeader, updateActiveNav, updateCartCount } from './ui/header'
 import { createAboutPage } from './ui/about'
 import { createCartPage } from './ui/cart-page'
 import { createCatalogPage, showAddedToCartToast } from './ui/catalog'
+import { createBookPage } from './ui/book'
 
 const app = document.querySelector<HTMLDivElement>('#app')!
 app.replaceChildren()
@@ -53,10 +54,10 @@ function renderRoute(): void {
     main.replaceChildren(createCartPage())
     activeRoute = '#/cart'
   } else if (route === 'book' && id) {
-    const section = createSection('Страница книги')
-    section.dataset.bookId = id
+    const decodedId = decodeURIComponent(id)
+    const foundBook = books.find((item) => item.id === decodedId)
 
-    main.replaceChildren(section)
+    main.replaceChildren(createBookPage(foundBook, handleAddToCart))
     activeRoute = '#/catalog'
   } else {
     main.replaceChildren(createAboutPage())
