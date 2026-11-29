@@ -69,6 +69,10 @@ export function createCartSummary(initialItems: CartItem[] = []): CartSummary {
     setLineValue(discountLine, `-${formatMoney(discount)}`)
     discountLine.hidden = discount === 0
     setLineValue(totalLine, formatMoney(total))
+
+    const isEmpty = items.length === 0
+    form.hidden = isEmpty
+    message.hidden = isEmpty
   }
 
   form.addEventListener('submit', (event) => {

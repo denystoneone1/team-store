@@ -89,14 +89,6 @@
   font-size: 16px;
 }
 
-.cart__total {
-  margin: 24px 0 0;
-  font-size: 20px;
-  font-weight: 700;
-  color: #000;
-  text-align: right;
-}
-
 @media (max-width: 600px) {
   .cart__row {
     grid-template-columns: 1fr auto;

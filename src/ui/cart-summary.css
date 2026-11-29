@@ -35,6 +35,11 @@
   gap: 8px;
 }
 
+.cart-summary__promo[hidden],
+.cart-summary__message[hidden] {
+  display: none;
+}
+
 .cart-summary__input {
   flex: 1;
   min-width: 0;
