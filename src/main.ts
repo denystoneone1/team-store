@@ -1,5 +1,6 @@
 import './style.css';
 import { createHeader, updateActiveNav } from './ui/header';
+import { createAboutPage } from './ui/about';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 app.replaceChildren();
@@ -38,7 +39,7 @@ function renderRoute(): void {
     main.replaceChildren(section);
     activeRoute = '#/catalog';
   } else {
-    main.replaceChildren(createSection('О нас'));
+    main.replaceChildren(createAboutPage());
   }
 
   updateActiveNav(header, activeRoute);
