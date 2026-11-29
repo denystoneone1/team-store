@@ -1,69 +1,69 @@
-import './card.css';
-import { type Book, CATEGORY_LABELS } from '../types';
+import './card.css'
+import { type Book, CATEGORY_LABELS } from '../types'
 
-const SVG_NS = "http://www.w3.org/2000/svg";
+const SVG_NS = 'http://www.w3.org/2000/svg'
 
-const FALLBACK_COVER = `data:image/svg+xml;utf8,<svg xmlns='${SVG_NS}' width='200' height='300'><rect width='100%' height='100%' fill='%23e5e7eb'/><text x='50%' y='50%' fill='%236b7280' font-family='sans-serif' font-size='14' text-anchor='middle'>Нет обложки</text></svg>`;
+const FALLBACK_COVER = `data:image/svg+xml;utf8,<svg xmlns='${SVG_NS}' width='200' height='300'><rect width='100%' height='100%' fill='%23e5e7eb'/><text x='50%' y='50%' fill='%236b7280' font-family='sans-serif' font-size='14' text-anchor='middle'>Нет обложки</text></svg>`
 
 export function createBookCard(
   book: Book,
   onAddToCart?: (book: Book) => void,
 ): HTMLElement {
-  const card = document.createElement("article");
-  card.className = "book-card";
-  card.dataset.bookId = book.id;
+  const card = document.createElement('article')
+  card.className = 'book-card'
+  card.dataset.bookId = book.id
 
-  const imageWrapper = document.createElement("div");
-  imageWrapper.className = "book-card__cover-wrapper";
+  const imageWrapper = document.createElement('div')
+  imageWrapper.className = 'book-card__cover-wrapper'
 
-  const cover = document.createElement("img");
-  cover.className = "book-card__cover";
-  cover.src = book.cover || FALLBACK_COVER;
-  cover.alt = book.title;
-  cover.loading = "lazy";
+  const cover = document.createElement('img')
+  cover.className = 'book-card__cover'
+  cover.src = book.cover || FALLBACK_COVER
+  cover.alt = book.title
+  cover.loading = 'lazy'
   cover.onerror = () => {
-    cover.onerror = null;
-    cover.src = FALLBACK_COVER;
-  };
+    cover.onerror = null
+    cover.src = FALLBACK_COVER
+  }
 
-  imageWrapper.append(cover);
+  imageWrapper.append(cover)
 
-  const cardBody = document.createElement("div");
-  cardBody.className = "book-card__body";
+  const cardBody = document.createElement('div')
+  cardBody.className = 'book-card__body'
 
-  const cardCategory = document.createElement("span");
-  cardCategory.className = "book-card__category";
-  cardCategory.textContent = CATEGORY_LABELS[book.category];
+  const cardCategory = document.createElement('span')
+  cardCategory.className = 'book-card__category'
+  cardCategory.textContent = CATEGORY_LABELS[book.category]
 
-  const cardTitle = document.createElement("h3");
-  cardTitle.className = "book-card__title";
-  cardTitle.textContent = book.title;
-  cardTitle.title = book.title;
+  const cardTitle = document.createElement('h3')
+  cardTitle.className = 'book-card__title'
+  cardTitle.textContent = book.title
+  cardTitle.title = book.title
 
-  const cardAuthor = document.createElement("p");
-  cardAuthor.className = "book-card__author";
-  cardAuthor.textContent = book.author;
-  cardAuthor.title = book.author;
+  const cardAuthor = document.createElement('p')
+  cardAuthor.className = 'book-card__author'
+  cardAuthor.textContent = book.author
+  cardAuthor.title = book.author
 
-  const cardFooter = document.createElement("div");
-  cardFooter.className = "book-card__footer";
+  const cardFooter = document.createElement('div')
+  cardFooter.className = 'book-card__footer'
 
-  const cardPrice = document.createElement("span");
-  cardPrice.className = "book-card__price";
-  cardPrice.textContent = `$${book.price}`;
+  const cardPrice = document.createElement('span')
+  cardPrice.className = 'book-card__price'
+  cardPrice.textContent = `$${book.price}`
 
-  const addButton = document.createElement("button");
-  addButton.type = "button";
-  addButton.className = "book-card__button";
-  addButton.textContent = "В корзину";
-  addButton.addEventListener("click", (event) => {
-    event.stopPropagation();
-    onAddToCart?.(book);
-  });
+  const addButton = document.createElement('button')
+  addButton.type = 'button'
+  addButton.className = 'book-card__button'
+  addButton.textContent = 'В корзину'
+  addButton.addEventListener('click', (event) => {
+    event.stopPropagation()
+    onAddToCart?.(book)
+  })
 
-  cardFooter.append(cardPrice, addButton);
-  cardBody.append(cardCategory, cardTitle, cardAuthor, cardFooter);
-  card.append(imageWrapper, cardBody);
+  cardFooter.append(cardPrice, addButton)
+  cardBody.append(cardCategory, cardTitle, cardAuthor, cardFooter)
+  card.append(imageWrapper, cardBody)
 
-  return card;
+  return card
 }
