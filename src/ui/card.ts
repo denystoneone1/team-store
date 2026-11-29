@@ -3,7 +3,7 @@ import { type Book, CATEGORY_LABELS } from '../types'
 
 const SVG_NS = 'http://www.w3.org/2000/svg'
 
-const FALLBACK_COVER = `data:image/svg+xml;utf8,<svg xmlns='${SVG_NS}' width='200' height='300'><rect width='100%' height='100%' fill='%23e5e7eb'/><text x='50%' y='50%' fill='%236b7280' font-family='sans-serif' font-size='14' text-anchor='middle'>Нет обложки</text></svg>`
+export const FALLBACK_COVER = `data:image/svg+xml;utf8,<svg xmlns='${SVG_NS}' width='200' height='300'><rect width='100%' height='100%' fill='%23e5e7eb'/><text x='50%' y='50%' fill='%236b7280' font-family='sans-serif' font-size='14' text-anchor='middle'>Нет обложки</text></svg>`
 
 export function createBookCard(
   book: Book,
@@ -12,6 +12,10 @@ export function createBookCard(
   const card = document.createElement('article')
   card.className = 'book-card'
   card.dataset.bookId = book.id
+  card.style.cursor = 'pointer'
+  card.addEventListener('click', () => {
+    window.location.hash = `#/book/${encodeURIComponent(book.id)}`
+  })
 
   const imageWrapper = document.createElement('div')
   imageWrapper.className = 'book-card__cover-wrapper'
