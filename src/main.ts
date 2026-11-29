@@ -1,7 +1,7 @@
 import './style.css'
 import type { Book, CartItem } from './types'
 import booksData from './data/books.json'
-import { addToCart } from './logic/cart'
+import { cartStore } from './state/cart-store'
 import { createHeader, updateActiveNav, updateCartCount } from './ui/header'
 import { createAboutPage } from './ui/about'
 import { createCartPage } from './ui/cart-page'
@@ -17,18 +17,19 @@ main.className = 'main'
 app.append(header, main)
 
 const books: Book[] = booksData as Book[]
-let cart: CartItem[] = []
 
 function getTotalCartItems(items: CartItem[]): number {
   return items.reduce((sum, item) => sum + item.quantity, 0)
 }
 
 function handleAddToCart(book: Book): void {
-  cart = addToCart(cart, book)
-  const totalCount = getTotalCartItems(cart)
-  updateCartCount(header, totalCount)
+  cartStore.addBook(book)
   showAddedToCartToast(book.title)
 }
+
+cartStore.subscribe((cart) => {
+  updateCartCount(header, getTotalCartItems(cart))
+})
 
 function createSection(titleText: string): HTMLElement {
   const section = document.createElement('section')
