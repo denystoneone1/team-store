@@ -17,3 +17,10 @@ export interface CartItem {
   book: Book
   quantity: number
 }
+
+export const CATEGORY_LABELS: Record<Category, string> = {
+  fantasy: "фэнтези",
+  science_fiction: "фантастика",
+  history: "история",
+  children: "детская литература",
+};

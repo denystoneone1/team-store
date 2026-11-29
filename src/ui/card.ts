@@ -1,14 +1,7 @@
-import "./card.css";
-import type { Book, Category } from "../types";
+import './card.css';
+import { type Book, CATEGORY_LABELS } from '../types';
 
-const CATEGORY_LABELS: Record<Category, string> = {
-  fantasy: "Фэнтези",
-  science_fiction: "Фантастика",
-  history: "История",
-  children: "Детям",
-};
-
-const SVG_NS = 'http://www.w3.org' + '/2000/svg';
+const SVG_NS = "http://www.w3.org/2000/svg";
 
 const FALLBACK_COVER = `data:image/svg+xml;utf8,<svg xmlns='${SVG_NS}' width='200' height='300'><rect width='100%' height='100%' fill='%23e5e7eb'/><text x='50%' y='50%' fill='%236b7280' font-family='sans-serif' font-size='14' text-anchor='middle'>Нет обложки</text></svg>`;
 
@@ -45,15 +38,15 @@ export function createBookCard(
   const cardTitle = document.createElement("h3");
   cardTitle.className = "book-card__title";
   cardTitle.textContent = book.title;
-  cardTitle.title = book.title; 
+  cardTitle.title = book.title;
 
   const cardAuthor = document.createElement("p");
   cardAuthor.className = "book-card__author";
   cardAuthor.textContent = book.author;
   cardAuthor.title = book.author;
 
-  const cardFooter  = document.createElement("div");
-  cardFooter .className = "book-card__footer";
+  const cardFooter = document.createElement("div");
+  cardFooter.className = "book-card__footer";
 
   const cardPrice = document.createElement("span");
   cardPrice.className = "book-card__price";
@@ -64,12 +57,12 @@ export function createBookCard(
   addButton.className = "book-card__button";
   addButton.textContent = "В корзину";
   addButton.addEventListener("click", (event) => {
-    event.stopPropagation(); 
+    event.stopPropagation();
     onAddToCart?.(book);
   });
 
-  cardFooter .append(cardPrice, addButton);
-  cardBody.append(cardCategory, cardTitle, cardAuthor, cardFooter );
+  cardFooter.append(cardPrice, addButton);
+  cardBody.append(cardCategory, cardTitle, cardAuthor, cardFooter);
   card.append(imageWrapper, cardBody);
 
   return card;
