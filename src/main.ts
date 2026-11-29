@@ -1,9 +1,10 @@
 import './style.css'
 import type { Book, CartItem } from './types'
 import booksData from './data/books.json'
-import { addToCart } from './logic/cart'
+import { cartStore } from './state/cart-store'
 import { createHeader, updateActiveNav, updateCartCount } from './ui/header'
 import { createAboutPage } from './ui/about'
+import { createCartPage } from './ui/cart-page'
 import { createCatalogPage, showAddedToCartToast } from './ui/catalog'
 import { createBookPage } from './ui/book'
 
@@ -17,27 +18,19 @@ main.className = 'main'
 app.append(header, main)
 
 const books: Book[] = booksData as Book[]
-let cart: CartItem[] = []
 
 function getTotalCartItems(items: CartItem[]): number {
   return items.reduce((sum, item) => sum + item.quantity, 0)
 }
 
 function handleAddToCart(book: Book): void {
-  cart = addToCart(cart, book)
-  const totalCount = getTotalCartItems(cart)
-  updateCartCount(header, totalCount)
+  cartStore.addBook(book)
   showAddedToCartToast(book.title)
 }
 
-function createSection(titleText: string): HTMLElement {
-  const section = document.createElement('section')
-  const title = document.createElement('h1')
-  title.textContent = titleText
-
-  section.append(title)
-  return section
-}
+cartStore.subscribe((cart) => {
+  updateCartCount(header, getTotalCartItems(cart))
+})
 
 function renderRoute(): void {
   const hash = window.location.hash || '#/about'
@@ -49,7 +42,7 @@ function renderRoute(): void {
     main.replaceChildren(createCatalogPage(books, handleAddToCart))
     activeRoute = '#/catalog'
   } else if (route === 'cart') {
-    main.replaceChildren(createSection('Корзина'))
+    main.replaceChildren(createCartPage())
     activeRoute = '#/cart'
   } else if (route === 'book' && id) {
     const decodedId = decodeURIComponent(id)
