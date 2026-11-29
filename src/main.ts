@@ -1,6 +1,7 @@
 import './style.css'
 import { createHeader, updateActiveNav } from './ui/header'
 import { createAboutPage } from './ui/about'
+import { createCartPage } from './ui/cart-page'
 
 const app = document.querySelector<HTMLDivElement>('#app')!
 app.replaceChildren()
@@ -30,7 +31,7 @@ function renderRoute(): void {
     main.replaceChildren(createSection('Каталог'))
     activeRoute = '#/catalog'
   } else if (route === 'cart') {
-    main.replaceChildren(createSection('Корзина'))
+    main.replaceChildren(createCartPage())
     activeRoute = '#/cart'
   } else if (route === 'book' && id) {
     const section = createSection('Страница книги')
