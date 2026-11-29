@@ -1,4 +1,4 @@
-import "./about.css";
+import './about.css';
 import { CATEGORIES, type Category } from "../types";
 
 const CATEGORY_LABELS: Record<Category, string> = {
@@ -48,7 +48,7 @@ export function createAboutPage(): HTMLElement {
 
     const link = document.createElement("a");
     link.className = "about__link";
-    link.href = `https://github.com/` + `${member.github}`;
+    link.href = `https://github.com/${member.github}`;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = `${member.name} (@${member.github})`;
