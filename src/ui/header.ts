@@ -39,3 +39,13 @@ export function updateActiveNav(
     link.classList.toggle('header__link--active', isActive)
   })
 }
+
+export function updateCartCount(header: HTMLElement, count: number): void {
+  const cartLink = header.querySelector<HTMLAnchorElement>(
+    '[data-route="#/cart"]',
+  )
+
+  if (cartLink) {
+    cartLink.textContent = count > 0 ? `Корзина (${count})` : 'Корзина'
+  }
+}
