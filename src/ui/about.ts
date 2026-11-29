@@ -1,12 +1,5 @@
 import './about.css';
-import { CATEGORIES, type Category } from "../types";
-
-const CATEGORY_LABELS: Record<Category, string> = {
-  fantasy: "фэнтези",
-  science_fiction: "научная фантастика",
-  history: "история",
-  children: "детская литература",
-};
+import { CATEGORIES, CATEGORY_LABELS } from '../types';
 
 const TEAM_MEMBERS = [
   {
