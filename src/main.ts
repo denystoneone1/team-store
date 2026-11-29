@@ -32,15 +32,6 @@ cartStore.subscribe((cart) => {
   updateCartCount(header, getTotalCartItems(cart))
 })
 
-function createSection(titleText: string): HTMLElement {
-  const section = document.createElement('section')
-  const title = document.createElement('h1')
-  title.textContent = titleText
-
-  section.append(title)
-  return section
-}
-
 function renderRoute(): void {
   const hash = window.location.hash || '#/about'
   const [, route, id] = hash.split('/')
