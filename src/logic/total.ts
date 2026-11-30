@@ -22,6 +22,10 @@ function getDiscountRate(promo?: string): number {
   return PROMO_CODES[promo.trim().toUpperCase()] ?? 0
 }
 
+export function isValidPromo(promo: string): boolean {
+  return getDiscountRate(promo) > 0
+}
+
 export function calculateTotal(items: CartItem[], promo?: string): CartTotal {
   const subtotalCents = items.reduce(
     (sum, item) => sum + toCents(item.book.price) * item.quantity,

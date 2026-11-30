@@ -29,3 +29,10 @@ export const CATEGORY_LABELS: Record<Category, string> = {
   history: 'история',
   children: 'детская литература',
 }
+
+export interface BookFilters {
+  search?: string
+  category?: Category | 'all' | ''
+  minPrice?: number | null
+  maxPrice?: number | null
+}

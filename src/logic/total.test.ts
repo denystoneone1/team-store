@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Book, CartItem } from '../types'
-import { calculateTotal } from './total'
+import { calculateTotal, isValidPromo } from './total'
 
 function makeItem(price: number, quantity = 1): CartItem {
   const book: Book = {
@@ -107,5 +107,21 @@ describe('calculateTotal', () => {
       discount: 33.33,
       total: 300,
     })
+  })
+})
+
+describe('isValidPromo', () => {
+  it('accepts a known promo code', () => {
+    expect(isValidPromo('SALE10')).toBe(true)
+  })
+
+  it('ignores case and spaces around the code', () => {
+    expect(isValidPromo(' sale10 ')).toBe(true)
+  })
+
+  it('rejects an unknown or empty code', () => {
+    expect(isValidPromo('SALE20')).toBe(false)
+    expect(isValidPromo('')).toBe(false)
+    expect(isValidPromo('   ')).toBe(false)
   })
 })
