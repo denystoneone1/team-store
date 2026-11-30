@@ -28,9 +28,12 @@ function handleAddToCart(book: Book): void {
   showAddedToCartToast(book.title)
 }
 
-cartStore.subscribe((cart) => {
+function renderCartCount(cart: CartItem[]): void {
   updateCartCount(header, getTotalCartItems(cart))
-})
+}
+
+renderCartCount(cartStore.getCart())
+cartStore.subscribe(renderCartCount)
 
 function renderRoute(): void {
   const hash = window.location.hash || '#/about'
