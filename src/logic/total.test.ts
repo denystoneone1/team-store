@@ -125,3 +125,35 @@ describe('isValidPromo', () => {
     expect(isValidPromo('   ')).toBe(false)
   })
 })
+
+describe('calculateTotal: new cases', () => {
+  it('applies SALE10 to a single book', () => {
+    const items = [makeItem(320)]
+
+    expect(calculateTotal(items, 'SALE10')).toEqual({
+      subtotal: 320,
+      discount: 32,
+      total: 288,
+    })
+  })
+
+  it('applies SALE10 to a mixed cart', () => {
+    const items = [makeItem(500, 2), makeItem(320)]
+
+    expect(calculateTotal(items, 'SALE10')).toEqual({
+      subtotal: 1320,
+      discount: 132,
+      total: 1188,
+    })
+  })
+
+  it('rounds half a cent up', () => {
+    const items = [makeItem(0.05)]
+
+    expect(calculateTotal(items, 'SALE10')).toEqual({
+      subtotal: 0.05,
+      discount: 0.01,
+      total: 0.04,
+    })
+  })
+})
