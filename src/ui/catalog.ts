@@ -5,16 +5,45 @@ import { sortBooks } from '../logic/sort'
 import { createBookCard } from './card'
 import { type CatalogControlsState, createFiltersPanel } from './filters'
 
-export function createCatalogPage(
-  books: Book[],
-  onAddToCart: (book: Book) => void,
-): HTMLElement {
+function createCatalogSection(): HTMLElement {
   const section = document.createElement('section')
   section.className = 'catalog'
 
   const title = document.createElement('h1')
   title.className = 'catalog__title'
   title.textContent = 'Каталог'
+
+  section.append(title)
+
+  return section
+}
+
+function createStatusMessage(text: string, className: string): HTMLElement {
+  const message = document.createElement('p')
+  message.className = className
+  message.setAttribute('role', 'status')
+  message.textContent = text
+
+  return message
+}
+
+export function createCatalogLoading(): HTMLElement {
+  const section = createCatalogSection()
+  section.append(createStatusMessage('Загрузка книг...', 'catalog__loading'))
+
+  return section
+}
+
+export function createCatalogPage(
+  books: Book[],
+  onAddToCart: (book: Book) => void,
+  notice?: string,
+): HTMLElement {
+  const section = createCatalogSection()
+
+  if (notice) {
+    section.append(createStatusMessage(notice, 'catalog__notice'))
+  }
 
   const grid = document.createElement('div')
   grid.className = 'catalog__grid'
@@ -48,7 +77,7 @@ export function createCatalogPage(
 
   renderBooks(books)
 
-  section.append(title, filtersPanel, grid, emptyMessage)
+  section.append(filtersPanel, grid, emptyMessage)
 
   return section
 }

@@ -2,6 +2,20 @@ import './book.css'
 import { type Book, CATEGORY_LABELS } from '../types'
 import { FALLBACK_COVER } from './card'
 
+export function createBookLoading(): HTMLElement {
+  const section = document.createElement('section')
+  section.className = 'book-page'
+
+  const message = document.createElement('p')
+  message.className = 'book-page__loading'
+  message.setAttribute('role', 'status')
+  message.textContent = 'Загрузка книги...'
+
+  section.append(message)
+
+  return section
+}
+
 export function createBookPage(
   book: Book | undefined,
   onAddToCart: (book: Book) => void,
