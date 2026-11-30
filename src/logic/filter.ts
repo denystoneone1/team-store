@@ -1,14 +1,6 @@
-import type { Book, Category } from '../types'
+import type { Book, BookFilters } from '../types'
 
-export function filterBooks(
-  books: Book[],
-  filters: {
-    search?: string
-    category?: Category | 'all' | ''
-    minPrice?: number | null
-    maxPrice?: number | null
-  },
-): Book[] {
+export function filterBooks(books: Book[], filters: BookFilters): Book[] {
   const normalizedSearch = filters.search?.trim().toLowerCase() ?? ''
   const category = filters.category ?? 'all'
   const minPrice = filters.minPrice
