@@ -50,3 +50,10 @@
     gap: 16px;
   }
 }
+
+.catalog__empty {
+  padding: 48px 16px;
+  text-align: center;
+  font-size: 18px;
+  color: #6b7280;
+}
