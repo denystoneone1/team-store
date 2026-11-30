@@ -1,5 +1,6 @@
 import { addToCart, decrease, increase, removeFromCart } from '../logic/cart'
 import type { Book, CartItem } from '../types'
+import { loadCart, saveCart } from './cart-storage'
 
 type CartListener = (cart: CartItem[]) => void
 
@@ -36,4 +37,6 @@ export function createCartStore(initialCart: CartItem[] = []): CartStore {
   }
 }
 
-export const cartStore = createCartStore()
+export const cartStore = createCartStore(loadCart())
+
+cartStore.subscribe((cart) => saveCart(cart))

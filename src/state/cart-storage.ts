@@ -30,9 +30,9 @@ function isCartItem(value: unknown): value is CartItem {
   )
 }
 
-export function loadCart(storage: CartStorage = localStorage): CartItem[] {
+export function loadCart(storage?: CartStorage): CartItem[] {
   try {
-    const saved = storage.getItem(CART_STORAGE_KEY)
+    const saved = (storage ?? localStorage).getItem(CART_STORAGE_KEY)
 
     if (saved === null) {
       return []
@@ -45,12 +45,10 @@ export function loadCart(storage: CartStorage = localStorage): CartItem[] {
   }
 }
 
-export function saveCart(
-  cart: CartItem[],
-  storage: CartStorage = localStorage,
-): void {
+export function saveCart(cart: CartItem[], storage?: CartStorage): void {
   try {
-    storage.setItem(CART_STORAGE_KEY, JSON.stringify(cart))
+    const target = storage ?? localStorage
+    target.setItem(CART_STORAGE_KEY, JSON.stringify(cart))
   } catch {
     // Хранилище может быть недоступно или переполнено: корзина продолжит работать в памяти.
   }
