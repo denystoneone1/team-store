@@ -1,38 +1,59 @@
 import { describe, expect, it } from 'vitest'
 import type { Book } from '../types'
-import booksData from '../data/books.json'
 import { sortBooks } from './sort'
 
-const BOOKS: Book[] = booksData as Book[]
+const MOCK_BOOKS: Book[] = [
+  {
+    id: '1',
+    title: 'Книга A',
+    author: 'Автор 1',
+    category: 'fantasy',
+    price: 25,
+  },
+  {
+    id: '2',
+    title: 'Книга B',
+    author: 'Автор 2',
+    category: 'science_fiction',
+    price: 40,
+  },
+  {
+    id: '3',
+    title: 'Книга C',
+    author: 'Автор 3',
+    category: 'history',
+    price: 15,
+  },
+]
 
 describe('sortBooks', () => {
   it('returns a copy in original order when order is "default"', () => {
-    const result = sortBooks(BOOKS, 'default')
+    const result = sortBooks(MOCK_BOOKS, 'default')
 
-    expect(result.map((book) => book.id)).toEqual(BOOKS.map((book) => book.id))
-    expect(result).not.toBe(BOOKS)
+    expect(result.map((book) => book.id)).toEqual(['1', '2', '3'])
+    expect(result).not.toBe(MOCK_BOOKS)
   })
 
   it('sorts books by price ascending', () => {
-    const result = sortBooks(BOOKS, 'price-asc')
+    const result = sortBooks(MOCK_BOOKS, 'price-asc')
     const prices = result.map((book) => book.price)
 
-    expect(prices).toEqual([10, 13, 16, 18, 19, 20, 21, 31, 31, 32, 37, 64])
+    expect(prices).toEqual([15, 25, 40])
   })
 
   it('sorts books by price descending', () => {
-    const result = sortBooks(BOOKS, 'price-desc')
+    const result = sortBooks(MOCK_BOOKS, 'price-desc')
     const prices = result.map((book) => book.price)
 
-    expect(prices).toEqual([64, 37, 32, 31, 31, 21, 20, 19, 18, 16, 13, 10])
+    expect(prices).toEqual([40, 25, 15])
   })
 
   it('does not mutate the original array', () => {
-    const snapshot = BOOKS.map((book) => ({ ...book }))
+    const snapshot = MOCK_BOOKS.map((book) => ({ ...book }))
 
-    sortBooks(BOOKS, 'price-asc')
-    sortBooks(BOOKS, 'price-desc')
+    sortBooks(MOCK_BOOKS, 'price-asc')
+    sortBooks(MOCK_BOOKS, 'price-desc')
 
-    expect(BOOKS).toEqual(snapshot)
+    expect(MOCK_BOOKS).toEqual(snapshot)
   })
 })

@@ -1,6 +1,9 @@
 import './catalog.css'
 import type { Book } from '../types'
+import { filterBooks } from '../logic/filter'
+import { sortBooks } from '../logic/sort'
 import { createBookCard } from './card'
+import { type CatalogControlsState, createFiltersPanel } from './filters'
 
 export function createCatalogPage(
   books: Book[],
@@ -16,10 +19,36 @@ export function createCatalogPage(
   const grid = document.createElement('div')
   grid.className = 'catalog__grid'
 
-  const cards = books.map((book) => createBookCard(book, onAddToCart))
-  grid.append(...cards)
+  const emptyMessage = document.createElement('p')
+  emptyMessage.className = 'catalog__empty'
+  emptyMessage.textContent = 'Ничего не найдено'
+  emptyMessage.hidden = true
 
-  section.append(title, grid)
+  function renderBooks(list: Book[]): void {
+    if (list.length === 0) {
+      grid.replaceChildren()
+      grid.hidden = true
+      emptyMessage.hidden = false
+      return
+    }
+
+    emptyMessage.hidden = true
+    grid.hidden = false
+    const cards = list.map((book) => createBookCard(book, onAddToCart))
+    grid.replaceChildren(...cards)
+  }
+
+  function handleControlsChange(state: CatalogControlsState): void {
+    const filtered = filterBooks(books, state.filters)
+    const sorted = sortBooks(filtered, state.sort)
+    renderBooks(sorted)
+  }
+
+  const filtersPanel = createFiltersPanel(handleControlsChange)
+
+  renderBooks(books)
+
+  section.append(title, filtersPanel, grid, emptyMessage)
 
   return section
 }
