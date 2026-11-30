@@ -27,6 +27,9 @@
 }
 
 .filters__label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
   font-size: 12px;
   font-weight: 500;
   color: #4b5563;
@@ -34,6 +37,7 @@
 
 .filters__input,
 .filters__select {
+  box-sizing: border-box;
   height: 38px;
   padding: 0 12px;
   border: 1px solid #d1d5db;
