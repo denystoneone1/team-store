@@ -1,6 +1,7 @@
 import './cart-page.css'
 import { calculateTotal } from '../logic/total'
 import { cartStore, type CartStore } from '../state/cart-store'
+import { createCartSummary } from './cart-summary'
 import type { CartItem } from '../types'
 
 function createButton(
@@ -91,8 +92,7 @@ export function createCartPage(store: CartStore = cartStore): HTMLElement {
 
   const content = document.createElement('div')
 
-  const total = document.createElement('p')
-  total.className = 'cart__total'
+  const summary = createCartSummary(store.getCart())
 
   function render(cart: CartItem[]): void {
     if (cart.length === 0) {
@@ -104,7 +104,7 @@ export function createCartPage(store: CartStore = cartStore): HTMLElement {
       content.replaceChildren(list)
     }
 
-    total.textContent = `Итого: $${calculateTotal(cart).total}`
+    summary.update(cart)
   }
 
   const unsubscribe = store.subscribe((cart) => {
@@ -116,7 +116,7 @@ export function createCartPage(store: CartStore = cartStore): HTMLElement {
   })
 
   render(store.getCart())
-  page.append(heading, content, total)
+  page.append(heading, content, summary.element)
 
   return page
 }
