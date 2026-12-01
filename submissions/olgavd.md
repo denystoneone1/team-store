@@ -18,7 +18,7 @@
 
 ## Ссылки
 
-- Интервью (я кандидат): ССЫЛКА_НА_ВИДЕО
+- Интервью (я кандидат): https://drive.google.com/file/d/1_VJdVTsGaHzKr4na6n_TvueEDQuR0ezp/view?usp=sharing
 - Деплой: https://denystoneone1.github.io/team-store/
 - Репозиторий: https://github.com/denystoneone1/team-store
 - Доска задач: https://github.com/users/denystoneone1/projects/1
